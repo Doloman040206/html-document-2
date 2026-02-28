@@ -2,25 +2,65 @@ document.addEventListener('DOMContentLoaded', () => {
 
     /* DATA (PRACTICALS) */
     const PRACTICALS = {
-        p1: {
-            title: "Опис бізнес логіки",
+        
+        p0: {
+            title: "Аналіз основних аспектів системи",
             left: [
-                { id: 'p1-1', label: 'Завдання системи' },
-                { id: 'p1-2', label: 'Можливості адміністратора' },
-                { id: 'p1-3', label: 'Можливості користувача' }
+                { id: 'p0-1', label: 'Актуальність теми та її проблематика' },
+                { id: 'p0-2', label: 'Завдання системи та мета роботи' },
+                { id: 'p0-3', label: 'Предмет та продукт роботи' }
             ],
             content: {
-                'p1-1': {
-                    title: 'Завдання системи',
+                'p0-1': {
+                    title: 'Актуальність теми та її проблематика',
 
-                    html: '<p class="p-biz">Проект "Pizza Day" є веб-додатком для презентації мережі піцерій.' +
-                        ' Сайт пропонує користувачам переглядати інформацію про піци, які пропонуються в мережі, а також отримувати інформацію про погоду (PublicWeatherWidget).</p>' +
-                        '<p class="p-biz">Додаючи сюди, загальна необхідність  даної системи полягає у збереженні всіх даних та інформації в одному місці (на одному сайті), тобто “all in one”. ' +
+                    html: '<p class="p-biz">Основна актуальність нашої системи буде полягати у тому, що зі зростанням попиту на онлайн-сервіси у сфері харчування, зростатиме і необхідність їх оптимізації.' +
+                        ' Особливо це буде актуально для малих та середніх мереж піцерій, які прагнуть оптимізувати взаємодію з кожним їх клієнтом та спростити так би мовити адміністрування асортименту.</p>' +
+                        '<p class="p-biz">Щодо проблематики, то головним чином вона буде полягати у забезпеченні зручності зберігання всіх даних та інформації в одному місці (на одному сайті), тобто “all in one”. ' +
                         'Тож, виходячи з попереднього, ми можемо сказати, що "Pizza Day" є динамічним веб-додатком, який надає користувачам інформацію і про піцу, яку пропонує мережа, і про загальну погоду в містах, де знаходяться найпопулярніші філіали. ' +
                         'Інтуїтивно зрозумілий інтерфейс та швидкий доступ до інформації роблять сайт зручним для відвідувачів.</p>'
                 },
 
-                'p1-2': {
+
+                'p0-2': {
+                    title: 'Завдання системи та мета роботи',
+
+                    html: '<p class="p-biz"> Метою нашої безпосередньої роботи є розробка інформаційної веб-системи піцерії Pizza-Day, що забезпечує зберігання, обробку та відображення даних про продукцію закладу з використанням клієнт-серверної архітектури та застосуванням реляційної бази даних.</p>'+
+                        '<p class="p-fr"> Основні ж завдання будуть включати:</p>' +
+                        '<p class="p-biz"> Аналіз предметної області діяльності піцерії.</p>' +
+                        '<p class="p-biz"> Проектування структури бази даних для зберігання інформації про нашу продукцію.</p>' +
+                        '<p class="p-biz"> Розроблення ER-діаграми відповідно до існуючої структури БД.</p>' +
+                        '<p class="p-biz"> Проектування компонентну архітектуру системи (Frontend, Backend, Database).</p>' +
+                        '<p class="p-biz"> Реалізація серверної частини із безпосереднім забезпеченням доступу до бази даних.</p>' +
+                        '<p class="p-biz"> Розроблення клієнтської частини для відображення меню.</p>'+
+                        '<p class="p-biz"> Забезпечення взаємодії між компонентами через HTTP-запити.</p>'+
+                        '<p class="p-biz"> Проведення фінального тестування функціонування нашої розробленої системи.</p>'
+
+                },
+
+
+                'p0-3': {
+                    title: 'Предмет та продукт роботи',
+
+                    html: '<p class="p-biz">Об’єктом самої роботи є програмний продукт — веб-орієнтована інформаційна система піцерії Pizza-Day, що реалізує збереження та відображення даних про асортимент продукції.</p>' +
+                        '<p class="p-biz">Предмет роботи ж зосереджується здебільшого саме на проєктуванні структури даних та так би мовити на побудові програмної архітектури системи.</p>' +
+                        '<p class="p-biz"> Тобто, іншими словами предмет роботи буде зосереджуватись на таких основних моментах як: архітектура клієнт-серверної інформаційної системи; структура підключеної реляційної бази даних; механізми взаємодії між Frontend та Backend;' +
+                        ' засоби організації та зберігання даних про надану продукцію (в нашому випадку - назва, склад інгредієнтів, ціна); реалізація ER-моделі та її відповідність фактичній структурі розробленої БД.</p>'
+
+                },
+            }
+        },
+
+
+        p1: {
+            title: "Опис бізнес логіки",
+            left: [
+                { id: 'p1-1', label: 'Можливості адміністратора' },
+                { id: 'p1-2', label: 'Можливості користувача' }
+            ],
+            content: {
+                
+                'p1-1': {
                     title: 'Адміністратор може:',
 
                     html: '<p class="p-biz"> Додавати/редагувати/видаляти піци (name, ingredients, price).</p>' +
@@ -36,7 +76,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
                 },
 
-                'p1-3': {
+                'p1-2': {
                     title: 'Користувач може:',
 
                     html: '<p class="p-biz"> Аналізувати наведені погодні умови для свого міста.</p>' +
@@ -49,8 +89,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 },
             }
         },
-
-
 
 
 
@@ -139,9 +177,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
         p4: {
-            title: "Діаграма UML",
+            title: "Діаграми",
             left: [
-                { id: 'p4-1', label: 'Діаграма UML' }
+                { id: 'p4-1', label: 'Діаграма UML' },
+                { id: 'p4-2', label: 'ER-діаграма' }
             ],
             content: {
                 'p4-1': {
@@ -149,7 +188,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
                     html: '<div class="result-image"><img id="resultImage" src="img/18.png" alt="Моє фото"></div>' +
                         '<p class="p-result">Більш чітке зображення можна побачити за ' +
-                        '<a class="uml-link" href="https://drive.google.com/drive/folders/1CbUhsuqdjDwnLCZv2i1VhY77VKTn1Uli?usp=drive_link" target="_blank" rel="noopener noreferrer">посиланням</a>.' +
+                        '<a class="uml-link" href="https://drive.google.com/drive/folders/1AbeBEyDiAEwASFmJ96UwjJffidqjW2ZX?usp=drive_link" target="_blank" rel="noopener noreferrer">посиланням</a>.' +
+                        '</p>'
+                },
+
+                'p4-2': {
+                    title: 'ER-діаграма',
+
+                    html: '<div class="result-image"><img id="resultImage" src="img/27.png" alt="Моє фото"></div>' +
+                        '<p class="p-result">Побачити наочне зображення або провзаємодіяти з ним можна за ' +
+                        '<a class="uml-link" href="https://drive.google.com/drive/folders/1BQPCEN0XjbIJFOHYQVzGnagFxEJp2yZ9?usp=drive_link" target="_blank" rel="noopener noreferrer">посиланням</a>.' +
                         '</p>'
                 },
             }
@@ -188,7 +236,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     html: '<p class="p-frontend">Інтерфейс прагне до простоти: адаптивний дизайн, видимі кнопки та зрозуміла навігація.</p>' +
                         '<p class="p-frontend"> Основний сценарій включає: відкриття меню → додавання адміністратором піци → користувач дивиться меню піц та погоду перед поїдкою у те чи інше місто філіалу.</p>' +
                         '<p class="p-frontend"> Всі секції та загальний текст "впадають в око", щоб користувачеві було легше сканувати сторінку.</p>' +
-                        '<p class="p-frontend"> При додванні піци до меню, система зручно повідомляє про типові та найпоширеніші помилки: неправильна ціна або ж незаповнення якогось поля.</p>' +
+                        '<p class="p-frontend"> При додаванні піци до меню, система зручно повідомляє про типові та найпоширеніші помилки: неправильна ціна або ж незаповнення якогось поля.</p>' +
                         '<p class="p-frontend"> Так як всім відомо, що більшість взаємодії з сайтом проходить через мобільні пристрої, тому велику увагу було приділено саме цьому аспекту: переміщення елементів та тексту при зменншенні екрану; адаптація каруселі та меню філіалів під всю ширину екрану користувача.</p>'
 
                 },
@@ -219,7 +267,11 @@ document.addEventListener('DOMContentLoaded', () => {
             title: "Опис Backend частини",
             left: [
                 { id: 'p6-1', label: 'Основні технології' },
-                { id: 'p6-2', label: 'Загальні REST ендпоїнти' }
+                { id: 'p6-2', label: 'Загальні REST ендпоїнти' },
+                { id: 'p6-3', label: 'Тестування програмного забезпечення' },
+                { id: 'p6-4', label: 'Розгортання програмного забезпечення' },
+                { id: 'p6-5', label: 'Перформанс' },
+                { id: 'p6-6', label: 'Винесення коду з проєкту' },
             ],
             content: {
                 'p6-1': {
@@ -244,6 +296,57 @@ document.addEventListener('DOMContentLoaded', () => {
                         '<p class="p-backend">PUT /api/piza → оновити піцу.</p>' +
                         '<p class="p-backend">DELETE /api/pizа → видалити піцу</p>' +
                         '<p class="p-backend">GET /api/weather → для зовнішнього погодного API.</p>'
+                },
+
+                'p6-3': {
+                    title: 'Тестування програмного забезпечення',
+
+
+                    html: '<p class="p-backend">На початку даного етапу, ми створили базу тестування будь-якого проєкту - UNIT-тести.</p>' +
+                        '<div class="result-image"><img id="resultImage" src="img/28.jpg" alt="Моє фото"></div>'+
+                        '<div class="result-image"><img id="resultImage" src="img/29.jpg" alt="Моє фото"></div>'+
+                        '<p class="p-backend">Далі, ми перейшли до безпосереднього тестування нашої БД шляхом лістингу вже інтеграційних тестів.</p>' +
+                        '<div class="result-image"><img id="resultImage" src="img/30.jpg" alt="Моє фото"></div>'+
+                        '<div class="result-image"><img id="resultImage" src="img/31.jpg" alt="Моє фото"></div>'+
+                        '<p class="p-backend">На останньому етапі нашого тестування, ми провели мутаційне тестування та підготували невеликий репорт про те як ми ефективно покрили код тестами.</p>' +
+                        '<div class="result-image"><img id="resultImage" src="img/32.jpg" alt="Моє фото"></div>'+
+                        '<div class="result-image"><img id="resultImage" src="img/33.jpg" alt="Моє фото"></div>'
+                },
+
+                'p6-4': {
+                    title: 'Розгортання програмного забезпечення',
+
+
+                    html: '<p class="p-fr">В даному аспекті розгортання ми розглядали саме CI/CD pipeline.</p>' +
+                        '<p class="p-backend">CI pipeline розглядався як процес автоматизованої перевірки коду при кожній зміні його в репозиторії: узгодженість коду з заданими йому параметрами лістингу; перевірка на build проекту та коректність проходження тестів.</p>' +
+                        '<div class="result-image"><img id="resultImage" src="img/34.jpg" alt="Моє фото"></div>'+
+                        '<div class="result-image"><img id="resultImage" src="img/35.jpg" alt="Моє фото"></div>'+
+                        '<p class="p-backend">Робота з CD ж, в свою чергу, мала на меті кожного разу розгортати нову версію ПЗ після додавання нового коміту у відповідну гілку на github.</p>' +
+                        '<div class="result-image"><img id="resultImage" src="img/36.jpg" alt="Моє фото"></div>'+
+                        '<div class="result-image"><img id="resultImage" src="img/37.jpg" alt="Моє фото"></div>'
+                },
+
+                'p6-5': {
+                    title: 'Перформанс',
+
+
+                    html: '<p class="p-fr"> Основна суть даного етапу полягала у аналізі фронтенд частини та тестуванні навантаження нашої системи.</p>' +
+                        '<p class="p-backend">Тож, аналіз фронтенду робився за рахунок спеціального інструменту lighthouse, який перевіряв та тестував нашу систему по чотирьом оснвним критеріям: performance, accessibility, best practices та SEO.</p>' +
+                        '<div class="result-image"><img id="resultImage" src="img/38.jpg" alt="Моє фото"></div>'+
+                        '<div class="result-image"><img id="resultImage" src="img/39.jpg" alt="Моє фото"></div>'+
+                        '<p class="p-backend">Навантаження ж виконувалось в самому браузері та мало на меті за певний проміжок часу зібрати дані та як результат надати їх у вигляді heapsnapshot типу файлів.</p>' +
+                        '<div class="result-image"><img id="resultImage" src="img/40.jpg" alt="Моє фото"></div>'
+                },
+
+                'p6-6': {
+                    title: 'Винесення коду з проєкту',
+
+
+                    html: '<p class="p-fr">Останнім етапом нашої роботи було винесення так би мовити в окрему біблілотеку найбільш вразливого модуля нашої системи -  бізнес логіки.</p>' +
+                        '<p class="p-backend">Для цього, після винесення, ми переписали відповний нами обраний модуль на Typescript, а вже в кінцевому нашому проекті ми виконали рефакторинг бізнес логіки і необхідний винесений модуль передали як залежність.</p>' +
+                        '<p class="p-backend">В кінцевому рахунку, це дало нам можливість уникнути такої ситуації в майбутньому, що якщо нам треба буде перекопіювати нашу бізнес логіку в якесь інше місце або проєкт, то ми не повинні будемо робити "Copy + Paste" коду, а просто можемо виконати необхідний імпорт модуля.</p>'+
+                        '<div class="result-image"><img id="resultImage" src="img/41.jpg" alt="Моє фото"></div>'+
+                        '<div class="result-image"><img id="resultImage" src="img/42.jpg" alt="Моє фото"></div>'     
                 },
 
             }
@@ -331,12 +434,11 @@ document.addEventListener('DOMContentLoaded', () => {
                     title: 'Посилання',
 
 
-                    html: '<p class="p-links"><a class="links" href="https://github.com/Doloman040206/my-work.git" target="_blank" rel="noopener noreferrer">Посилання</a> на репозиторій веб-застосунку.</p>' +
-                        '<p class="p-links"><a class="links" href="https://brown-ravens-say.loca.lt" target="_blank" rel="noopener noreferrer">Посилання</a> на загальний сайт веб-застосунку.</p>' +
-                        '<p class="p-links"><a class="links" href="https://brown-ravens-say.loca.lt/admin" target="_blank" rel="noopener noreferrer">Посилання</a> на адмін-панель веб-застосунку з паролем 84.40.219.25.</p>' +
-                        '<p class="p-links"><a class="links" href="https://github.com/Doloman040206/html-document.git" target="_blank" rel="noopener noreferrer">Посилання</a> на репозиторій звітного html-документу з паролем 84.40.219.25.</p>' +
-                        '<p class="p-links"><a class="links" href="https://doloman040206.github.io/html-document/" target="_blank" rel="noopener noreferrer">Посилання</a> на розгорнуту сторінку звітного html-документу. </p>' +
-                        '<p class="p-links"><a class="links" href="https://drive.google.com/drive/folders/1CbUhsuqdjDwnLCZv2i1VhY77VKTn1Uli?usp=drive_link" target="_blank" rel="noopener noreferrer">Посилання</a> на діаграму UML.</p>'
+                    html: '<p class="p-links"><a class="links" href="https://github.com/Doloman040206/my-project.git" target="_blank" rel="noopener noreferrer">Посилання</a> на репозиторій веб-застосунку.</p>' +
+                        '<p class="p-links"><a class="links" href="https://github.com/Doloman040206/html-document.git" target="_blank" rel="noopener noreferrer">Посилання</a> на репозиторій звітного html-документу.</p>' +
+                        '<p class="p-links"><a class="links" href="https://doloman040206.github.io/html-document/" target="_blank" rel="noopener noreferrer">Посилання</a> на розгорнуту сторінку звітного html-документу.</p>' +
+                        '<p class="p-links"><a class="links" href="https://drive.google.com/drive/folders/1AbeBEyDiAEwASFmJ96UwjJffidqjW2ZX?usp=drive_link" target="_blank" rel="noopener noreferrer">Посилання</a> на діаграму UML.</p>'+
+                        '<p class="p-links"><a class="links" href="https://drive.google.com/drive/folders/1BQPCEN0XjbIJFOHYQVzGnagFxEJp2yZ9?usp=drive_link" target="_blank" rel="noopener noreferrer">Посилання</a> на ER-діаграму.</p>'
                 },
             }
         }
