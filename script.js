@@ -435,8 +435,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
                     html: '<p class="p-links"><a class="links" href="https://github.com/Doloman040206/my-project.git" target="_blank" rel="noopener noreferrer">Посилання</a> на репозиторій веб-застосунку.</p>' +
-                        '<p class="p-links"><a class="links" href="https://github.com/Doloman040206/html-document.git" target="_blank" rel="noopener noreferrer">Посилання</a> на репозиторій звітного html-документу.</p>' +
-                        '<p class="p-links"><a class="links" href="https://doloman040206.github.io/html-document/" target="_blank" rel="noopener noreferrer">Посилання</a> на розгорнуту сторінку звітного html-документу.</p>' +
+                        '<p class="p-links"><a class="links" href="https://github.com/Doloman040206/html-document-2.git" target="_blank" rel="noopener noreferrer">Посилання</a> на репозиторій звітного html-документу.</p>' +
+                        '<p class="p-links"><a class="links" href="https://doloman040206.github.io/html-document-2/" target="_blank" rel="noopener noreferrer">Посилання</a> на розгорнуту сторінку звітного html-документу.</p>' +
                         '<p class="p-links"><a class="links" href="https://drive.google.com/drive/folders/1AbeBEyDiAEwASFmJ96UwjJffidqjW2ZX?usp=drive_link" target="_blank" rel="noopener noreferrer">Посилання</a> на діаграму UML.</p>'+
                         '<p class="p-links"><a class="links" href="https://drive.google.com/drive/folders/1BQPCEN0XjbIJFOHYQVzGnagFxEJp2yZ9?usp=drive_link" target="_blank" rel="noopener noreferrer">Посилання</a> на ER-діаграму.</p>'
                 },
